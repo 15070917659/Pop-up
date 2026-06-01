@@ -28,10 +28,11 @@ const config = {
 // 温馨提示数据
 const tipsData = {
   messages: [
-    "多喝水哦~", "保持微笑呀", "每天元气满满!",
-    "记得吃水果", "保持好心情", "好好爱自己",
-    "我想你了", "梦想成真", "顺顺利利",
-    "早点休息", "别熬夜", "天冷了，多穿衣服"
+    "六一儿童节快乐"
+    // , "保持微笑呀", "每天元气满满!",
+    // "记得吃水果", "保持好心情", "好好爱自己",
+    // "我想你了", "梦想成真", "顺顺利利",
+    // "早点休息", "别熬夜", "天冷了，多穿衣服"
   ],
   // 使用CSS中定义的主题类名
   themeClasses: [
@@ -64,7 +65,7 @@ const tipsData = {
 */
 
 // 标题文本
-let titleText = "亲爱的某某某"; // 默认标题
+let titleText = "彭笑小朋友"; // 默认标题
 
 // 弹窗队列和计时器
 let tipsQueue = [];
@@ -117,10 +118,10 @@ function setupAudio() {
 function playBackgroundMusic() {
   try {
     elements.bgMusic.play().catch(error => {
-      console.log('音乐播放失败，需要用户交互: - app.js:120', error);
+      console.log('音乐播放失败，需要用户交互: - app.js:121', error);
     });
   } catch (error) {
-    console.error('播放音乐时发生错误: - app.js:123', error);
+    console.error('播放音乐时发生错误: - app.js:124', error);
   }
 }
 
@@ -580,7 +581,7 @@ function makeDraggable(element, handle) {
 function executeJump() {
   // 这个函数会被1.js中的代码调用
   // 确保跳转逻辑正常工作
-  console.log('准备执行跳转... - app.js:583');
+  console.log('准备执行跳转... - app.js:584');
 }
 
 // 导出必要的函数供其他脚本使用
